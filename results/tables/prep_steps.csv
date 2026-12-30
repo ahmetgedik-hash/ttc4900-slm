@@ -1,0 +1,6 @@
+adim,aciklama,kalan_kayit
+1_ham,Ham veri seti,4900
+2_normalizasyon,NFKC + boşluk sadeleştirme (değişen 4900 kayıt),4900
+3_kisa_metin,20 karakterden kısa metinler çıkarıldı,4900
+4_tekillesme,Yinelenen metin+etiket çıkarıldı (360); çelişen etiketli 1 metin grubu çıkarıldı,4538
+5_ayrim,"Tabakalı ayrım (seed=42): eğitim 3267, doğrulama 363, test 908",4538

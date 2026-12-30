@@ -1,0 +1,8 @@
+{
+ "eval_dk": 1,
+ "toplam_dk": 99,
+ "bert_dk_ham": 40.4,
+ "llm_dk_ham": 57.7,
+ "eval_sn": {"evaluate": 61, "error_analysis": 1, "make_figures": 4},
+ "not": "Bu makinede gozlenen sureler (dakika): BERTurk 5 tohum egitim + degerlendirme 40,4; uretken modeller 3 model x 2 kosul yukleme + cikarim 57,7; evaluate + error_analysis + make_figures 1,1. Toplam 99,2 -> 99."
+}

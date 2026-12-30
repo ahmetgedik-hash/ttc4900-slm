@@ -1,0 +1,909 @@
+id,y_true,y_pred,y_raw,correct
+9,siyaset,siyaset,Kategori: siyaset,1
+11,siyaset,kultur,Kategori: kultur,0
+12,siyaset,siyaset,Kategori: siyaset,1
+13,siyaset,__parse_error__,Kategori: sosyal_saklı,0
+18,siyaset,siyaset,Kategori: siyaset,1
+19,siyaset,ekonomi,Kategori: ekonomi,0
+22,siyaset,siyaset,Kategori: siyaset,1
+29,siyaset,siyaset,Kategori: siyaset,1
+38,siyaset,teknoloji,Kategori: teknoloji,0
+44,siyaset,siyaset,Kategori: siyaset,1
+47,siyaset,teknoloji,Kategori: teknoloji,0
+50,siyaset,ekonomi,Kategori: ekonomi,0
+55,siyaset,ekonomi,Kategori: ekonomi,0
+57,siyaset,siyaset,Kategori: siyaset,1
+60,siyaset,siyaset,Kategori: siyaset,1
+66,siyaset,ekonomi,Kategori: ekonomi,0
+70,siyaset,ekonomi,Kategori: ekonomi,0
+75,siyaset,__parse_error__,Kategori: sosyal_media,0
+76,siyaset,siyaset,Kategori: siyaset,1
+78,siyaset,siyaset,Kategori: siyaset,1
+88,siyaset,ekonomi,Kategori: ekonomi,0
+101,siyaset,saglik,Kategori: saglik,0
+104,siyaset,siyaset,Kategori: siyaset,1
+108,siyaset,ekonomi,Kategori: ekonomi,0
+109,siyaset,ekonomi,Kategori: ekonomi,0
+111,siyaset,siyaset,Kategori: siyaset,1
+112,siyaset,ekonomi,Kategori: ekonomi,0
+113,siyaset,ekonomi,Kategori: ekonomi,0
+117,siyaset,siyaset,Kategori: siyaset,1
+118,siyaset,siyaset,Kategori: siyaset,1
+119,siyaset,siyaset,Kategori: siyaset,1
+124,siyaset,ekonomi,Kategori: ekonomi,0
+128,siyaset,siyaset,Kategori: siyaset,1
+129,siyaset,ekonomi,Kategori: ekonomi,0
+132,siyaset,siyaset,Kategori: siyaset,1
+136,siyaset,siyaset,Siyaset,1
+137,siyaset,ekonomi,Kategori: ekonomi,0
+138,siyaset,siyaset,Kategori: siyaset,1
+146,siyaset,dunya,Dunya,0
+154,siyaset,siyaset,Kategori: siyaset,1
+159,siyaset,ekonomi,Kategori: ekonomi,0
+161,siyaset,siyaset,Kategori: siyaset,1
+162,siyaset,siyaset,Kategori: siyaset,1
+183,siyaset,siyaset,Kategori: siyaset,1
+186,siyaset,siyaset,Kategori: siyaset,1
+188,siyaset,siyaset,Kategori: siyaset,1
+198,siyaset,ekonomi,Kategori: ekonomi,0
+202,siyaset,siyaset,Kategori: siyaset,1
+209,siyaset,ekonomi,Kategori: ekonomi,0
+211,siyaset,__parse_error__,Kategori: sosyal_sakinlik,0
+213,siyaset,__parse_error__,Kategori: sosyal_sakinlik,0
+221,siyaset,ekonomi,Kategori: ekonomi,0
+224,siyaset,siyaset,Kategori: siyaset,1
+227,siyaset,siyaset,Siyaset,1
+229,siyaset,siyaset,Kategori: siyaset,1
+231,siyaset,ekonomi,Kategori: ekonomi,0
+234,siyaset,siyaset,Siyaset,1
+254,siyaset,siyaset,Kategori: siyaset,1
+260,siyaset,ekonomi,Kategori: ekonomi,0
+261,siyaset,__parse_error__,Kategori: sosyal_karardan,0
+273,siyaset,siyaset,Kategori: siyaset,1
+278,siyaset,ekonomi,Kategori: ekonomi,0
+281,siyaset,ekonomi,Kategori: ekonomi,0
+283,siyaset,ekonomi,Kategori: ekonomi,0
+302,siyaset,siyaset,Kategori: siyaset,1
+303,siyaset,siyaset,Kategori: siyaset,1
+314,siyaset,siyaset,Kategori: siyaset,1
+319,siyaset,teknoloji,Kategori: teknoloji,0
+336,siyaset,siyaset,Kategori: siyaset,1
+349,siyaset,teknoloji,Kategori: teknoloji,0
+351,siyaset,__parse_error__,Kategori: sosyal_karşılama,0
+354,siyaset,siyaset,Kategori: siyaset,1
+363,siyaset,siyaset,Kategori: siyaset,1
+368,siyaset,siyaset,Kategori: siyaset,1
+378,siyaset,siyaset,Kategori: siyaset,1
+382,siyaset,ekonomi,Kategori: ekonomi,0
+394,siyaset,ekonomi,Kategori: ekonomi,0
+400,siyaset,siyaset,Siyaset,1
+401,siyaset,ekonomi,Kategori: ekonomi,0
+402,siyaset,ekonomi,Kategori: ekonomi,0
+406,siyaset,siyaset,Kategori: siyaset,1
+407,siyaset,siyaset,Kategori: siyaset,1
+408,siyaset,siyaset,Kategori: siyaset,1
+414,siyaset,ekonomi,Ekonomi,0
+419,siyaset,ekonomi,Kategori: ekonomi,0
+422,siyaset,siyaset,Kategori: siyaset,1
+427,siyaset,teknoloji,Kategori: teknoloji,0
+434,siyaset,teknoloji,Kategori: teknoloji,0
+438,siyaset,ekonomi,Kategori: ekonomi,0
+439,siyaset,siyaset,Kategori: siyaset,1
+451,siyaset,ekonomi,Kategori: ekonomi,0
+463,siyaset,siyaset,Kategori: siyaset,1
+465,siyaset,teknoloji,Kategori: teknoloji,0
+472,siyaset,siyaset,Kategori: siyaset,1
+476,siyaset,siyaset,Kategori: siyaset,1
+479,siyaset,siyaset,Kategori: siyaset,1
+484,siyaset,siyaset,Kategori: siyaset,1
+486,siyaset,kultur,Kategori: kultur,0
+494,siyaset,ekonomi,Kategori: ekonomi,0
+503,siyaset,ekonomi,Ekonomi,0
+508,siyaset,siyaset,Kategori: siyaset,1
+518,siyaset,siyaset,Kategori: siyaset,1
+519,siyaset,siyaset,Kategori: siyaset,1
+529,siyaset,siyaset,Kategori: siyaset,1
+540,siyaset,siyaset,Kategori: siyaset,1
+545,siyaset,ekonomi,Kategori: ekonomi,0
+546,siyaset,siyaset,Kategori: siyaset,1
+551,siyaset,ekonomi,Kategori: ekonomi,0
+563,siyaset,ekonomi,Kategori: ekonomi,0
+566,siyaset,siyaset,Kategori: siyaset,1
+570,siyaset,siyaset,Kategori: siyaset,1
+585,siyaset,siyaset,Kategori: siyaset,1
+586,siyaset,ekonomi,Kategori: ekonomi,0
+587,siyaset,siyaset,Kategori: siyaset,1
+588,siyaset,siyaset,Kategori: siyaset,1
+591,siyaset,siyaset,Kategori: siyaset,1
+598,siyaset,siyaset,Kategori: siyaset,1
+602,siyaset,kultur,Kategori: kultur,0
+604,siyaset,ekonomi,Kategori: ekonomi,0
+606,siyaset,ekonomi,Kategori: ekonomi,0
+612,siyaset,siyaset,Kategori: siyaset,1
+617,siyaset,ekonomi,Kategori: ekonomi,0
+625,siyaset,ekonomi,Kategori: ekonomi,0
+626,siyaset,siyaset,Kategori: siyaset,1
+629,siyaset,ekonomi,Kategori: ekonomi,0
+630,siyaset,ekonomi,Kategori: ekonomi,0
+633,siyaset,siyaset,Kategori: siyaset,1
+636,siyaset,ekonomi,Kategori: ekonomi,0
+637,siyaset,ekonomi,Kategori: ekonomi,0
+644,siyaset,ekonomi,Kategori: ekonomi,0
+648,siyaset,ekonomi,Kategori: ekonomi,0
+654,siyaset,siyaset,Kategori: siyaset,1
+655,siyaset,siyaset,Kategori: siyaset,1
+663,siyaset,teknoloji,Kategori: teknoloji,0
+667,siyaset,ekonomi,Kategori: ekonomi,0
+682,siyaset,ekonomi,Kategori: ekonomi,0
+684,siyaset,siyaset,Kategori: siyaset,1
+697,siyaset,siyaset,Kategori: siyaset,1
+701,dunya,ekonomi,Kategori: ekonomi,0
+704,dunya,ekonomi,Kategori: ekonomi,0
+713,dunya,ekonomi,Kategori: ekonomi,0
+714,dunya,dunya,Dunya,1
+720,dunya,ekonomi,Kategori: ekonomi,0
+721,dunya,ekonomi,Kategori: ekonomi,0
+727,dunya,spor,Kategori: spor,0
+732,dunya,kultur,Kategori: kultur,0
+734,dunya,ekonomi,Kategori: ekonomi,0
+735,dunya,ekonomi,Kategori: ekonomi,0
+740,dunya,ekonomi,Kategori: ekonomi,0
+747,dunya,ekonomi,Kategori: ekonomi,0
+752,dunya,ekonomi,Kategori: ekonomi,0
+758,dunya,dunya,Kategori: dunya,1
+762,dunya,ekonomi,Kategori: ekonomi,0
+764,dunya,ekonomi,Kategori: ekonomi,0
+771,dunya,ekonomi,Kategori: ekonomi,0
+780,dunya,ekonomi,Kategori: ekonomi,0
+785,dunya,siyaset,Kategori: siyaset,0
+787,dunya,ekonomi,Kategori: ekonomi,0
+791,dunya,siyaset,Kategori: siyaset,0
+795,dunya,kultur,Kategori: kultur,0
+798,dunya,__parse_error__,Teknikoloji,0
+799,dunya,ekonomi,Kategori: ekonomi,0
+806,dunya,ekonomi,Kategori: ekonomi,0
+807,dunya,ekonomi,Kategori: ekonomi,0
+822,dunya,spor,Kategori: spor,0
+830,dunya,ekonomi,Kategori: ekonomi,0
+833,dunya,spor,Kategori: spor,0
+837,dunya,ekonomi,Kategori: ekonomi,0
+841,dunya,teknoloji,Kategori: teknoloji,0
+860,dunya,ekonomi,Kategori: ekonomi,0
+863,dunya,siyaset,Kategori: siyaset,0
+864,dunya,saglik,Saglık,0
+865,dunya,ekonomi,Kategori: ekonomi,0
+870,dunya,siyaset,Kategori: siyaset,0
+874,dunya,ekonomi,Kategori: ekonomi,0
+891,dunya,teknoloji,Kategori: teknoloji,0
+893,dunya,ekonomi,Kategori: ekonomi,0
+895,dunya,ekonomi,Kategori: ekonomi,0
+904,dunya,ekonomi,Kategori: ekonomi,0
+905,dunya,ekonomi,Kategori: ekonomi,0
+909,dunya,siyaset,Kategori: siyaset,0
+910,dunya,spor,Kategori: spor,0
+918,dunya,siyaset,Kategori: siyaset,0
+920,dunya,siyaset,Kategori: siyaset,0
+921,dunya,siyaset,Kategori: siyaset,0
+935,dunya,ekonomi,Kategori: ekonomi,0
+945,dunya,siyaset,Kategori: siyaset,0
+946,dunya,ekonomi,Kategori: ekonomi,0
+947,dunya,ekonomi,Kategori: ekonomi,0
+948,dunya,ekonomi,Kategori: ekonomi,0
+956,dunya,siyaset,Kategori: siyaset,0
+957,dunya,ekonomi,Kategori: ekonomi,0
+974,dunya,siyaset,Kategori: siyaset,0
+976,dunya,ekonomi,Kategori: ekonomi,0
+979,dunya,ekonomi,Kategori: ekonomi,0
+982,dunya,teknoloji,Kategori: teknoloji,0
+995,dunya,dunya,Kategori: dunya,1
+1002,dunya,ekonomi,Kategori: ekonomi,0
+1015,dunya,__parse_error__,Teknikoloji,0
+1020,dunya,kultur,Kategori: kultur,0
+1022,dunya,siyaset,Kategori: siyaset,0
+1037,dunya,siyaset,Kategori: siyaset,0
+1044,dunya,siyaset,Kategori: siyaset,0
+1046,dunya,spor,Kategori: spor,0
+1050,dunya,dunya,Kategori: dunya,1
+1052,dunya,ekonomi,Kategori: ekonomi,0
+1054,dunya,dunya,Kategori: dunya,1
+1074,dunya,ekonomi,Kategori: ekonomi,0
+1080,dunya,ekonomi,Kategori: ekonomi,0
+1087,dunya,ekonomi,Kategori: ekonomi,0
+1088,dunya,ekonomi,Kategori: ekonomi,0
+1094,dunya,ekonomi,Kategori: ekonomi,0
+1096,dunya,ekonomi,Kategori: ekonomi,0
+1098,dunya,ekonomi,Kategori: ekonomi,0
+1101,dunya,siyaset,Kategori: siyaset,0
+1102,dunya,dunya,Kategori: dunya,1
+1107,dunya,ekonomi,Kategori: ekonomi,0
+1111,dunya,ekonomi,Kategori: ekonomi,0
+1116,dunya,ekonomi,Kategori: ekonomi,0
+1124,dunya,ekonomi,Kategori: ekonomi,0
+1129,dunya,ekonomi,Kategori: ekonomi,0
+1138,dunya,dunya,Dunya,1
+1146,dunya,ekonomi,Kategori: ekonomi,0
+1166,dunya,siyaset,Kategori: siyaset,0
+1167,dunya,ekonomi,Kategori: ekonomi,0
+1170,dunya,ekonomi,Kategori: ekonomi,0
+1171,dunya,siyaset,Kategori: siyaset,0
+1172,dunya,ekonomi,Kategori: ekonomi,0
+1173,dunya,ekonomi,Kategori: ekonomi,0
+1178,dunya,ekonomi,Kategori: ekonomi,0
+1183,dunya,ekonomi,Kategori: ekonomi,0
+1187,dunya,ekonomi,Kategori: ekonomi,0
+1188,dunya,ekonomi,Kategori: ekonomi,0
+1189,dunya,ekonomi,Kategori: ekonomi,0
+1198,dunya,teknoloji,Kategori: teknoloji,0
+1204,dunya,ekonomi,Kategori: ekonomi,0
+1206,dunya,ekonomi,Kategori: ekonomi,0
+1207,dunya,ekonomi,Kategori: ekonomi,0
+1215,dunya,siyaset,Kategori: siyaset,0
+1219,dunya,siyaset,Kategori: siyaset,0
+1221,dunya,ekonomi,Kategori: ekonomi,0
+1222,dunya,ekonomi,Ekonomi,0
+1225,dunya,ekonomi,Kategori: ekonomi,0
+1227,dunya,ekonomi,Kategori: ekonomi,0
+1237,dunya,ekonomi,Kategori: ekonomi,0
+1241,dunya,siyaset,Kategori: siyaset,0
+1258,dunya,teknoloji,Teknoloji,0
+1265,dunya,kultur,Kategori: kultur,0
+1272,dunya,siyaset,Kategori: siyaset,0
+1274,dunya,ekonomi,Kategori: ekonomi,0
+1280,dunya,dunya,Dunya,1
+1281,dunya,kultur,Kategori: kultur,0
+1282,dunya,siyaset,Kategori: siyaset,0
+1284,dunya,ekonomi,Kategori: ekonomi,0
+1285,dunya,ekonomi,Kategori: ekonomi,0
+1286,dunya,ekonomi,Kategori: ekonomi,0
+1290,dunya,siyaset,Kategori: siyaset,0
+1291,dunya,ekonomi,Kategori: ekonomi,0
+1296,dunya,ekonomi,Kategori: ekonomi,0
+1298,dunya,ekonomi,Kategori: ekonomi,0
+1312,dunya,siyaset,Kategori: siyaset,0
+1314,dunya,ekonomi,Kategori: ekonomi,0
+1321,dunya,ekonomi,Kategori: ekonomi,0
+1324,dunya,ekonomi,Kategori: ekonomi,0
+1335,dunya,ekonomi,Kategori: ekonomi,0
+1347,dunya,ekonomi,Kategori: ekonomi,0
+1355,dunya,ekonomi,Kategori: ekonomi,0
+1359,dunya,kultur,Kategori: kultur,0
+1382,dunya,ekonomi,Kategori: ekonomi,0
+1384,dunya,siyaset,Kategori: siyaset,0
+1385,dunya,ekonomi,Kategori: ekonomi,0
+1390,dunya,dunya,Kategori: dunya,1
+1395,dunya,ekonomi,Kategori: ekonomi,0
+1398,dunya,ekonomi,Kategori: ekonomi,0
+1400,ekonomi,ekonomi,Kategori: ekonomi,1
+1404,ekonomi,ekonomi,Ekonomi,1
+1407,ekonomi,ekonomi,Ekonomi,1
+1409,ekonomi,ekonomi,Kategori: ekonomi,1
+1422,ekonomi,ekonomi,Kategori: ekonomi,1
+1425,ekonomi,ekonomi,Kategori: ekonomi,1
+1433,ekonomi,ekonomi,Kategori: ekonomi,1
+1443,ekonomi,ekonomi,Kategori: ekonomi,1
+1446,ekonomi,teknoloji,Kategori: teknoloji,0
+1447,ekonomi,ekonomi,Kategori: ekonomi,1
+1448,ekonomi,ekonomi,Kategori: ekonomi,1
+1451,ekonomi,ekonomi,Ekonomi,1
+1453,ekonomi,ekonomi,Kategori: ekonomi,1
+1454,ekonomi,ekonomi,Ekonomi,1
+1456,ekonomi,ekonomi,Ekonomi,1
+1461,ekonomi,ekonomi,Kategori: ekonomi,1
+1463,ekonomi,teknoloji,Kategori: teknoloji,0
+1465,ekonomi,ekonomi,Kategori: ekonomi,1
+1469,ekonomi,teknoloji,Kategori: teknoloji,0
+1472,ekonomi,ekonomi,Kategori: ekonomi,1
+1473,ekonomi,spor,Kategori: spor,0
+1475,ekonomi,ekonomi,Kategori: ekonomi,1
+1478,ekonomi,ekonomi,Ekonomi,1
+1481,ekonomi,ekonomi,Kategori: ekonomi,1
+1483,ekonomi,ekonomi,Ekonomi,1
+1485,ekonomi,ekonomi,Ekonomi,1
+1493,ekonomi,ekonomi,Kategori: ekonomi,1
+1495,ekonomi,ekonomi,Ekonomi,1
+1498,ekonomi,teknoloji,Kategori: teknoloji,0
+1499,ekonomi,ekonomi,Kategori: ekonomi,1
+1503,ekonomi,ekonomi,Ekonomi,1
+1505,ekonomi,ekonomi,Kategori: ekonomi,1
+1506,ekonomi,ekonomi,Kategori: ekonomi,1
+1507,ekonomi,ekonomi,Ekonomi,1
+1511,ekonomi,spor,Kategori: spor,0
+1518,ekonomi,ekonomi,Kategori: ekonomi,1
+1519,ekonomi,ekonomi,Kategori: ekonomi,1
+1521,ekonomi,ekonomi,Kategori: ekonomi,1
+1526,ekonomi,ekonomi,Kategori: ekonomi,1
+1533,ekonomi,teknoloji,Kategori: teknoloji,0
+1538,ekonomi,ekonomi,Kategori: ekonomi,1
+1545,ekonomi,ekonomi,Kategori: ekonomi,1
+1546,ekonomi,siyaset,Kategori: siyaset,0
+1554,ekonomi,ekonomi,Kategori: ekonomi,1
+1566,ekonomi,ekonomi,Ekonomi,1
+1577,ekonomi,ekonomi,Ekonomi,1
+1583,ekonomi,ekonomi,Kategori: ekonomi,1
+1584,ekonomi,ekonomi,Ekonomi,1
+1595,ekonomi,ekonomi,Ekonomi,1
+1605,ekonomi,ekonomi,Kategori: ekonomi,1
+1607,ekonomi,ekonomi,Ekonomi,1
+1615,ekonomi,ekonomi,Ekonomi,1
+1618,ekonomi,ekonomi,Ekonomi,1
+1625,ekonomi,ekonomi,Kategori: ekonomi,1
+1630,ekonomi,ekonomi,Ekonomi,1
+1634,ekonomi,ekonomi,Ekonomi,1
+1637,ekonomi,ekonomi,Kategori: ekonomi,1
+1640,ekonomi,ekonomi,Kategori: ekonomi,1
+1643,ekonomi,ekonomi,Ekonomi,1
+1650,ekonomi,ekonomi,Kategori: ekonomi,1
+1651,ekonomi,ekonomi,Kategori: ekonomi,1
+1652,ekonomi,ekonomi,Ekonomi,1
+1654,ekonomi,kultur,Kategori: kultur,0
+1657,ekonomi,ekonomi,Kategori: ekonomi,1
+1658,ekonomi,ekonomi,Kategori: ekonomi,1
+1669,ekonomi,ekonomi,Kategori: ekonomi,1
+1682,ekonomi,ekonomi,Kategori: ekonomi,1
+1683,ekonomi,teknoloji,Kategori: teknoloji,0
+1704,ekonomi,ekonomi,Kategori: ekonomi,1
+1707,ekonomi,ekonomi,Ekonomi,1
+1709,ekonomi,ekonomi,Kategori: ekonomi,1
+1731,ekonomi,ekonomi,Kategori: ekonomi,1
+1736,ekonomi,teknoloji,Kategori: teknoloji,0
+1738,ekonomi,ekonomi,Kategori: ekonomi,1
+1747,ekonomi,ekonomi,Kategori: ekonomi,1
+1750,ekonomi,__parse_error__,Teknikoloji,0
+1752,ekonomi,ekonomi,Kategori: ekonomi,1
+1762,ekonomi,ekonomi,Ekonomi,1
+1776,ekonomi,ekonomi,Kategori: ekonomi,1
+1787,ekonomi,ekonomi,Ekonomi,1
+1791,ekonomi,ekonomi,Kategori: ekonomi,1
+1792,ekonomi,ekonomi,Kategori: ekonomi,1
+1803,ekonomi,ekonomi,Kategori: ekonomi,1
+1805,ekonomi,__parse_error__,Teknikoloji,0
+1807,ekonomi,teknoloji,Kategori: teknoloji,0
+1825,ekonomi,ekonomi,Ekonomi,1
+1838,ekonomi,ekonomi,Kategori: ekonomi,1
+1840,ekonomi,ekonomi,Kategori: ekonomi,1
+1841,ekonomi,ekonomi,Kategori: ekonomi,1
+1849,ekonomi,ekonomi,Kategori: ekonomi,1
+1850,ekonomi,ekonomi,Kategori: ekonomi,1
+1852,ekonomi,ekonomi,Kategori: ekonomi,1
+1853,ekonomi,ekonomi,Ekonomi,1
+1861,ekonomi,ekonomi,Kategori: ekonomi,1
+1862,ekonomi,ekonomi,Kategori: ekonomi,1
+1865,ekonomi,ekonomi,Kategori: ekonomi,1
+1870,ekonomi,ekonomi,Kategori: ekonomi,1
+1880,ekonomi,ekonomi,Kategori: ekonomi,1
+1885,ekonomi,ekonomi,Kategori: ekonomi,1
+1892,ekonomi,ekonomi,Kategori: ekonomi,1
+1912,ekonomi,teknoloji,Teknoloji,0
+1915,ekonomi,ekonomi,Kategori: ekonomi,1
+1917,ekonomi,ekonomi,Kategori: ekonomi,1
+1922,ekonomi,ekonomi,Kategori: ekonomi,1
+1924,ekonomi,ekonomi,Kategori: ekonomi,1
+1928,ekonomi,ekonomi,Kategori: ekonomi,1
+1938,ekonomi,ekonomi,Kategori: ekonomi,1
+1946,ekonomi,ekonomi,Kategori: ekonomi,1
+1951,ekonomi,ekonomi,Kategori: ekonomi,1
+1952,ekonomi,ekonomi,Kategori: ekonomi,1
+1956,ekonomi,ekonomi,Kategori: ekonomi,1
+1963,ekonomi,teknoloji,Kategori: teknoloji,0
+1969,ekonomi,ekonomi,Kategori: ekonomi,1
+1971,ekonomi,ekonomi,Kategori: ekonomi,1
+1984,ekonomi,teknoloji,Kategori: teknoloji,0
+1992,ekonomi,ekonomi,Kategori: ekonomi,1
+2001,ekonomi,saglik,Saglik,0
+2006,ekonomi,teknoloji,Kategori: teknoloji,0
+2015,ekonomi,ekonomi,Kategori: ekonomi,1
+2017,ekonomi,ekonomi,Kategori: ekonomi,1
+2021,ekonomi,ekonomi,Ekonomi,1
+2025,ekonomi,ekonomi,Kategori: ekonomi,1
+2030,ekonomi,ekonomi,Kategori: ekonomi,1
+2031,ekonomi,ekonomi,Kategori: ekonomi,1
+2035,ekonomi,ekonomi,Kategori: ekonomi,1
+2037,ekonomi,saglik,Saglık,0
+2042,ekonomi,ekonomi,Ekonomi,1
+2049,ekonomi,ekonomi,Kategori: ekonomi,1
+2052,ekonomi,ekonomi,Kategori: ekonomi,1
+2055,ekonomi,siyaset,Siyaset,0
+2058,ekonomi,ekonomi,Kategori: ekonomi,1
+2069,ekonomi,ekonomi,Kategori: ekonomi,1
+2080,ekonomi,teknoloji,Kategori: teknoloji,0
+2084,ekonomi,ekonomi,Kategori: ekonomi,1
+2086,ekonomi,ekonomi,Kategori: ekonomi,1
+2090,ekonomi,ekonomi,Kategori: ekonomi,1
+2095,ekonomi,ekonomi,Kategori: ekonomi,1
+2098,ekonomi,ekonomi,Ekonomi,1
+2102,kultur,ekonomi,Kategori: ekonomi,0
+2115,kultur,ekonomi,Kategori: ekonomi,0
+2128,kultur,saglik,Saglık,0
+2138,kultur,spor,Kategori: spor,0
+2146,kultur,spor,Kategori: spor,0
+2162,kultur,ekonomi,Kategori: ekonomi,0
+2166,kultur,ekonomi,Kategori: ekonomi,0
+2174,kultur,ekonomi,Kategori: ekonomi,0
+2183,kultur,teknoloji,Kategori: teknoloji,0
+2188,kultur,ekonomi,Kategori: ekonomi,0
+2192,kultur,__parse_error__,Kategori: sosyal_media,0
+2199,kultur,__parse_error__,Teknik,0
+2201,kultur,saglik,Kategori: saglik,0
+2211,kultur,ekonomi,Kategori: ekonomi,0
+2236,kultur,spor,Kategori: spor,0
+2242,kultur,ekonomi,Kategori: ekonomi,0
+2245,kultur,spor,Kategori: spor,0
+2246,kultur,ekonomi,Kategori: ekonomi,0
+2247,kultur,kultur,Kategori: kultur,1
+2251,kultur,ekonomi,Kategori: ekonomi,0
+2257,kultur,teknoloji,Kategori: teknoloji,0
+2258,kultur,teknoloji,Kategori: teknoloji,0
+2265,kultur,ekonomi,Kategori: ekonomi,0
+2266,kultur,siyaset,Kategori: siyaset,0
+2268,kultur,teknoloji,Kategori: teknoloji,0
+2279,kultur,__parse_error__,Kategori: sosyal_media,0
+2280,kultur,ekonomi,Kategori: ekonomi,0
+2286,kultur,ekonomi,Kategori: ekonomi,0
+2292,kultur,spor,Kategori: spor,0
+2294,kultur,kultur,Kategori: kultur,1
+2297,kultur,ekonomi,Kategori: ekonomi,0
+2298,kultur,kultur,Kategori: kultur,1
+2303,kultur,ekonomi,Kategori: ekonomi,0
+2313,kultur,ekonomi,Kategori: ekonomi,0
+2315,kultur,spor,Kategori: spor,0
+2342,kultur,ekonomi,Kategori: ekonomi,0
+2346,kultur,teknoloji,Kategori: teknoloji,0
+2355,kultur,saglik,Kategori: saglik,0
+2359,kultur,ekonomi,Kategori: ekonomi,0
+2366,kultur,ekonomi,Kategori: ekonomi,0
+2371,kultur,ekonomi,Kategori: ekonomi,0
+2372,kultur,ekonomi,Kategori: ekonomi,0
+2394,kultur,teknoloji,Kategori: teknoloji,0
+2396,kultur,ekonomi,Kategori: ekonomi,0
+2403,kultur,kultur,Kategori: kultur,1
+2404,kultur,ekonomi,Kategori: ekonomi,0
+2405,kultur,spor,Kategori: spor,0
+2423,kultur,ekonomi,Kategori: ekonomi,0
+2429,kultur,ekonomi,Kategori: ekonomi,0
+2431,kultur,ekonomi,Kategori: ekonomi,0
+2440,kultur,ekonomi,Kategori: ekonomi,0
+2443,kultur,ekonomi,Kategori: ekonomi,0
+2449,kultur,dunya,Kategori: dunya,0
+2456,kultur,ekonomi,Kategori: ekonomi,0
+2463,kultur,spor,Kategori: spor,0
+2477,kultur,ekonomi,Kategori: ekonomi,0
+2483,kultur,teknoloji,Teknoloji,0
+2487,kultur,ekonomi,Kategori: ekonomi,0
+2495,kultur,teknoloji,Kategori: teknoloji,0
+2507,kultur,dunya,Kategori: dunya,0
+2513,kultur,kultur,Kategori: kultur,1
+2524,kultur,teknoloji,Kategori: teknoloji,0
+2530,kultur,teknoloji,Kategori: teknoloji,0
+2533,kultur,ekonomi,Kategori: ekonomi,0
+2534,kultur,ekonomi,Kategori: ekonomi,0
+2536,kultur,kultur,Kategori: kultur,1
+2537,kultur,ekonomi,Kategori: ekonomi,0
+2549,kultur,kultur,Kategori: kultur,1
+2552,kultur,spor,Kategori: spor,0
+2561,kultur,ekonomi,Kategori: ekonomi,0
+2563,kultur,ekonomi,Kategori: ekonomi,0
+2565,kultur,teknoloji,Teknoloji,0
+2566,kultur,ekonomi,Kategori: ekonomi,0
+2576,kultur,teknoloji,Kategori: teknoloji,0
+2581,kultur,ekonomi,Kategori: ekonomi,0
+2583,kultur,ekonomi,Kategori: ekonomi,0
+2603,kultur,ekonomi,Kategori: ekonomi,0
+2604,kultur,ekonomi,Kategori: ekonomi,0
+2606,kultur,ekonomi,Kategori: ekonomi,0
+2609,kultur,saglik,Saglık,0
+2615,kultur,ekonomi,Kategori: ekonomi,0
+2618,kultur,kultur,Kategori: kultur,1
+2624,kultur,ekonomi,Kategori: ekonomi,0
+2627,kultur,ekonomi,Kategori: ekonomi,0
+2632,kultur,__parse_error__,Kategori: sporo,0
+2634,kultur,ekonomi,Kategori: ekonomi,0
+2647,kultur,__parse_error__,Teknikoloji,0
+2651,kultur,ekonomi,Kategori: ekonomi,0
+2667,kultur,teknoloji,Kategori: teknoloji,0
+2670,kultur,ekonomi,Kategori: ekonomi,0
+2671,kultur,ekonomi,Kategori: ekonomi,0
+2681,kultur,spor,Kategori: spor,0
+2687,kultur,kultur,Kategori: kultur,1
+2690,kultur,kultur,Kategori: kultur,1
+2694,kultur,teknoloji,Kategori: teknoloji,0
+2695,kultur,kultur,Kategori: kultur,1
+2697,kultur,ekonomi,Kategori: ekonomi,0
+2699,kultur,ekonomi,Kategori: ekonomi,0
+2700,kultur,teknoloji,Teknoloji,0
+2702,kultur,saglik,Saglık,0
+2706,kultur,teknoloji,Teknoloji,0
+2727,kultur,ekonomi,Kategori: ekonomi,0
+2728,kultur,spor,Kategori: spor,0
+2733,kultur,ekonomi,Kategori: ekonomi,0
+2744,kultur,ekonomi,Kategori: ekonomi,0
+2745,kultur,ekonomi,Kategori: ekonomi,0
+2746,kultur,kultur,Kategori: kultur,1
+2748,kultur,kultur,Kategori: kultur,1
+2760,kultur,kultur,Kategori: kultur,1
+2761,kultur,spor,Kategori: spor,0
+2769,kultur,ekonomi,Kategori: ekonomi,0
+2772,kultur,teknoloji,Kategori: teknoloji,0
+2786,kultur,ekonomi,Kategori: ekonomi,0
+2800,saglik,ekonomi,Kategori: ekonomi,0
+2802,saglik,ekonomi,Kategori: ekonomi,0
+2807,saglik,ekonomi,Kategori: ekonomi,0
+2811,saglik,ekonomi,Kategori: ekonomi,0
+2818,saglik,saglik,Kategori: saglik,1
+2819,saglik,ekonomi,Kategori: ekonomi,0
+2820,saglik,ekonomi,Kategori: ekonomi,0
+2834,saglik,ekonomi,Kategori: ekonomi,0
+2839,saglik,ekonomi,Kategori: ekonomi,0
+2843,saglik,ekonomi,Kategori: ekonomi,0
+2853,saglik,ekonomi,Kategori: ekonomi,0
+2859,saglik,teknoloji,Kategori: teknoloji,0
+2865,saglik,saglik,Saglık,1
+2869,saglik,teknoloji,Kategori: teknoloji,0
+2876,saglik,kultur,Kategori: kultur,0
+2886,saglik,ekonomi,Kategori: ekonomi,0
+2887,saglik,ekonomi,Kategori: ekonomi,0
+2890,saglik,ekonomi,Kategori: ekonomi,0
+2903,saglik,ekonomi,Kategori: ekonomi,0
+2908,saglik,ekonomi,Kategori: ekonomi,0
+2916,saglik,ekonomi,Kategori: ekonomi,0
+2921,saglik,ekonomi,Kategori: ekonomi,0
+2923,saglik,ekonomi,Kategori: ekonomi,0
+2928,saglik,ekonomi,Kategori: ekonomi,0
+2931,saglik,ekonomi,Kategori: ekonomi,0
+2935,saglik,ekonomi,Kategori: ekonomi,0
+2945,saglik,saglik,Saglık,1
+2947,saglik,saglik,Saglık,1
+2949,saglik,__parse_error__,Kategori: medya,0
+2954,saglik,ekonomi,Kategori: ekonomi,0
+2957,saglik,saglik,Kategori: saglik,1
+2959,saglik,saglik,Kategori: saglik,1
+2963,saglik,saglik,Saglik,1
+2965,saglik,dunya,Kategori: dunya,0
+2969,saglik,ekonomi,Kategori: ekonomi,0
+2981,saglik,ekonomi,Kategori: ekonomi,0
+2984,saglik,ekonomi,Kategori: ekonomi,0
+2990,saglik,saglik,Saglık,1
+2991,saglik,ekonomi,Kategori: ekonomi,0
+2999,saglik,teknoloji,Kategori: teknoloji,0
+3004,saglik,ekonomi,Kategori: ekonomi,0
+3010,saglik,ekonomi,Kategori: ekonomi,0
+3013,saglik,saglik,Saglık,1
+3023,saglik,ekonomi,Kategori: ekonomi,0
+3024,saglik,ekonomi,Kategori: ekonomi,0
+3025,saglik,ekonomi,Kategori: ekonomi,0
+3027,saglik,teknoloji,Kategori: teknoloji,0
+3028,saglik,ekonomi,Kategori: ekonomi,0
+3030,saglik,ekonomi,Kategori: ekonomi,0
+3049,saglik,ekonomi,Kategori: ekonomi,0
+3058,saglik,saglik,Kategori: saglik,1
+3074,saglik,ekonomi,Kategori: ekonomi,0
+3085,saglik,saglik,Kategori: saglik,1
+3088,saglik,ekonomi,Kategori: ekonomi,0
+3091,saglik,ekonomi,Kategori: ekonomi,0
+3093,saglik,ekonomi,Kategori: ekonomi,0
+3096,saglik,saglik,Kategori: saglik,1
+3100,saglik,saglik,Saglık,1
+3102,saglik,ekonomi,Kategori: ekonomi,0
+3103,saglik,ekonomi,Kategori: ekonomi,0
+3110,saglik,saglik,Kategori: saglik,1
+3113,saglik,ekonomi,Kategori: ekonomi,0
+3114,saglik,saglik,Kategori: saglik,1
+3115,saglik,saglik,Saglık,1
+3116,saglik,__parse_error__,Teknikoloji,0
+3118,saglik,ekonomi,Kategori: ekonomi,0
+3121,saglik,saglik,Kategori: saglik,1
+3136,saglik,ekonomi,Kategori: ekonomi,0
+3138,saglik,ekonomi,Kategori: ekonomi,0
+3140,saglik,ekonomi,Kategori: ekonomi,0
+3144,saglik,ekonomi,Kategori: ekonomi,0
+3147,saglik,ekonomi,Kategori: ekonomi,0
+3151,saglik,saglik,Saglık,1
+3156,saglik,saglik,Kategori: saglik,1
+3158,saglik,saglik,Saglık,1
+3159,saglik,ekonomi,Kategori: ekonomi,0
+3160,saglik,ekonomi,Kategori: ekonomi,0
+3169,saglik,saglik,Saglik,1
+3176,saglik,teknoloji,Kategori: teknoloji,0
+3180,saglik,ekonomi,Kategori: ekonomi,0
+3183,saglik,ekonomi,Kategori: ekonomi,0
+3184,saglik,saglik,Saglık,1
+3186,saglik,ekonomi,Kategori: ekonomi,0
+3195,saglik,saglik,Saglık,1
+3199,saglik,ekonomi,Kategori: ekonomi,0
+3201,saglik,ekonomi,Kategori: ekonomi,0
+3204,saglik,ekonomi,Kategori: ekonomi,0
+3219,saglik,teknoloji,Kategori: teknoloji,0
+3232,saglik,saglik,Kategori: saglik,1
+3239,saglik,teknoloji,Kategori: teknoloji,0
+3244,saglik,ekonomi,Kategori: ekonomi,0
+3254,saglik,ekonomi,Kategori: ekonomi,0
+3255,saglik,teknoloji,Kategori: teknoloji,0
+3279,saglik,ekonomi,Kategori: ekonomi,0
+3283,saglik,saglik,Kategori: saglik,1
+3284,saglik,teknoloji,Kategori: teknoloji,0
+3306,saglik,ekonomi,Kategori: ekonomi,0
+3317,saglik,ekonomi,Kategori: ekonomi,0
+3320,saglik,ekonomi,Kategori: ekonomi,0
+3325,saglik,saglik,Kategori: saglik,1
+3326,saglik,ekonomi,Kategori: ekonomi,0
+3329,saglik,saglik,Saglık,1
+3331,saglik,ekonomi,Kategori: ekonomi,0
+3332,saglik,ekonomi,Kategori: ekonomi,0
+3334,saglik,ekonomi,Kategori: ekonomi,0
+3335,saglik,ekonomi,Kategori: ekonomi,0
+3350,saglik,ekonomi,Kategori: ekonomi,0
+3357,saglik,saglik,Saglık,1
+3381,saglik,ekonomi,Kategori: ekonomi,0
+3395,saglik,saglik,Saglık,1
+3398,saglik,ekonomi,Kategori: ekonomi,0
+3405,saglik,ekonomi,Kategori: ekonomi,0
+3409,saglik,saglik,Saglık,1
+3422,saglik,saglik,Kategori: saglik,1
+3449,saglik,ekonomi,Kategori: ekonomi,0
+3451,saglik,saglik,Kategori: saglik,1
+3467,saglik,ekonomi,Kategori: ekonomi,0
+3469,saglik,saglik,Saglık,1
+3474,saglik,saglik,Saglık,1
+3475,saglik,ekonomi,Kategori: ekonomi,0
+3478,saglik,ekonomi,Kategori: ekonomi,0
+3481,saglik,ekonomi,Kategori: ekonomi,0
+3482,saglik,ekonomi,Kategori: ekonomi,0
+3488,saglik,saglik,Saglık,1
+3490,saglik,saglik,Saglık,1
+3497,saglik,ekonomi,Kategori: ekonomi,0
+3506,spor,ekonomi,Kategori: ekonomi,0
+3519,spor,__parse_error__,Teknikoloji,0
+3530,spor,spor,Kategori: spor,1
+3534,spor,spor,Kategori: spor,1
+3547,spor,spor,Kategori: spor,1
+3558,spor,spor,Kategori: spor,1
+3563,spor,dunya,Dunya,0
+3567,spor,ekonomi,Kategori: ekonomi,0
+3568,spor,__parse_error__,Teknik,0
+3574,spor,siyaset,Kategori: siyaset,0
+3576,spor,spor,Kategori: spor,1
+3581,spor,ekonomi,Kategori: ekonomi,0
+3586,spor,ekonomi,Kategori: ekonomi,0
+3590,spor,ekonomi,Kategori: ekonomi,0
+3598,spor,ekonomi,Ekonomi,0
+3601,spor,spor,Kategori: spor,1
+3603,spor,spor,Kategori: spor,1
+3608,spor,spor,Kategori: spor,1
+3610,spor,spor,Kategori: spor,1
+3615,spor,kultur,Kategori: kultur,0
+3616,spor,spor,Kategori: spor,1
+3621,spor,spor,Kategori: spor,1
+3623,spor,ekonomi,Kategori: ekonomi,0
+3624,spor,spor,Kategori: spor,1
+3625,spor,spor,Kategori: spor,1
+3638,spor,teknoloji,Teknoloji,0
+3639,spor,spor,Kategori: spor,1
+3646,spor,ekonomi,Ekonomi,0
+3647,spor,ekonomi,Kategori: ekonomi,0
+3655,spor,spor,Kategori: spor,1
+3664,spor,spor,Kategori: spor,1
+3665,spor,__parse_error__,Teknikoloji,0
+3666,spor,spor,Kategori: spor,1
+3671,spor,__parse_error__,Teknikoloji,0
+3686,spor,spor,Kategori: spor,1
+3696,spor,spor,Kategori: spor,1
+3699,spor,ekonomi,Kategori: ekonomi,0
+3705,spor,spor,Spor,1
+3706,spor,ekonomi,Kategori: ekonomi,0
+3708,spor,saglik,Saglık,0
+3719,spor,ekonomi,Kategori: ekonomi,0
+3721,spor,ekonomi,Kategori: ekonomi,0
+3733,spor,spor,Kategori: spor,1
+3739,spor,spor,Kategori: spor,1
+3752,spor,ekonomi,Kategori: ekonomi,0
+3753,spor,spor,Kategori: spor,1
+3773,spor,__parse_error__,Teknikoloji,0
+3778,spor,spor,Kategori: spor,1
+3784,spor,__parse_error__,Teknikoloji,0
+3789,spor,spor,Kategori: spor,1
+3791,spor,spor,Kategori: spor,1
+3797,spor,saglik,Saglık,0
+3815,spor,spor,Kategori: spor,1
+3819,spor,spor,Kategori: spor,1
+3820,spor,ekonomi,Kategori: ekonomi,0
+3843,spor,dunya,Kategori: dunya,0
+3846,spor,spor,Kategori: spor,1
+3847,spor,ekonomi,Kategori: ekonomi,0
+3862,spor,spor,Kategori: spor,1
+3864,spor,spor,Kategori: spor,1
+3865,spor,spor,Kategori: spor,1
+3876,spor,spor,Kategori: spor,1
+3881,spor,spor,Kategori: spor,1
+3885,spor,spor,Kategori: spor,1
+3887,spor,ekonomi,Kategori: ekonomi,0
+3891,spor,spor,Kategori: spor,1
+3898,spor,spor,Kategori: spor,1
+3901,spor,spor,Kategori: spor,1
+3905,spor,spor,Kategori: spor,1
+3907,spor,spor,Kategori: spor,1
+3910,spor,spor,Kategori: spor,1
+3914,spor,spor,Kategori: spor,1
+3918,spor,spor,Kategori: spor,1
+3923,spor,__parse_error__,Teknikoloji,0
+3931,spor,ekonomi,Kategori: ekonomi,0
+3943,spor,spor,Kategori: spor,1
+3944,spor,spor,Kategori: spor,1
+3947,spor,spor,Kategori: spor,1
+3949,spor,ekonomi,Kategori: ekonomi,0
+3955,spor,__parse_error__,Teknikoloji,0
+3957,spor,spor,Kategori: spor,1
+3959,spor,spor,Kategori: spor,1
+3960,spor,spor,Kategori: spor,1
+3963,spor,spor,Kategori: spor,1
+3964,spor,spor,Kategori: spor,1
+3971,spor,teknoloji,Kategori: teknoloji,0
+3974,spor,spor,Kategori: spor,1
+3975,spor,ekonomi,Kategori: ekonomi,0
+3979,spor,__parse_error__,Teknik kategoride sınıflandırılm,0
+3998,spor,spor,Kategori: spor,1
+4009,spor,ekonomi,Kategori: ekonomi,0
+4010,spor,spor,Kategori: spor,1
+4013,spor,saglik,Saglık,0
+4018,spor,ekonomi,Kategori: ekonomi,0
+4021,spor,ekonomi,Kategori: ekonomi,0
+4022,spor,spor,Kategori: spor,1
+4023,spor,spor,Kategori: spor,1
+4025,spor,spor,Kategori: spor,1
+4033,spor,__parse_error__,Kategori: sosyal_media,0
+4036,spor,spor,Kategori: spor,1
+4037,spor,ekonomi,Kategori: ekonomi,0
+4050,spor,spor,Kategori: spor,1
+4053,spor,spor,Kategori: spor,1
+4060,spor,spor,Kategori: spor,1
+4063,spor,ekonomi,Kategori: ekonomi,0
+4068,spor,ekonomi,Kategori: ekonomi,0
+4073,spor,siyaset,Kategori: siyaset,0
+4078,spor,ekonomi,Kategori: ekonomi,0
+4088,spor,ekonomi,Kategori: ekonomi,0
+4092,spor,saglik,Saglik,0
+4098,spor,siyaset,Siyaset,0
+4103,spor,spor,Kategori: spor,1
+4106,spor,saglik,Saglık,0
+4108,spor,__parse_error__,Teknikoloji,0
+4111,spor,spor,Kategori: spor,1
+4113,spor,__parse_error__,Teknikoloji,0
+4118,spor,__parse_error__,Teknikoloji,0
+4124,spor,spor,Kategori: spor,1
+4126,spor,spor,Kategori: spor,1
+4127,spor,dunya,Dunya,0
+4129,spor,spor,Kategori: spor,1
+4131,spor,spor,Kategori: spor,1
+4150,spor,ekonomi,Kategori: ekonomi,0
+4153,spor,spor,Kategori: spor,1
+4179,spor,spor,Kategori: spor,1
+4188,spor,spor,Kategori: spor,1
+4199,spor,spor,Kategori: spor,1
+4200,teknoloji,teknoloji,Kategori: teknoloji,1
+4203,teknoloji,teknoloji,Kategori: teknoloji,1
+4209,teknoloji,teknoloji,Kategori: teknoloji,1
+4221,teknoloji,teknoloji,Teknoloji,1
+4231,teknoloji,teknoloji,Kategori: teknoloji,1
+4237,teknoloji,ekonomi,Kategori: ekonomi,0
+4239,teknoloji,teknoloji,Kategori: teknoloji,1
+4246,teknoloji,teknoloji,Kategori: teknoloji,1
+4264,teknoloji,teknoloji,Kategori: teknoloji,1
+4272,teknoloji,ekonomi,Kategori: ekonomi,0
+4275,teknoloji,teknoloji,Kategori: teknoloji,1
+4281,teknoloji,teknoloji,Teknoloji,1
+4284,teknoloji,teknoloji,Kategori: teknoloji,1
+4285,teknoloji,teknoloji,Kategori: teknoloji,1
+4288,teknoloji,__parse_error__,Teknik ve fiziki takip sürecinde det,0
+4297,teknoloji,teknoloji,Kategori: teknoloji,1
+4300,teknoloji,teknoloji,Kategori: teknoloji,1
+4301,teknoloji,teknoloji,Kategori: teknoloji,1
+4303,teknoloji,teknoloji,Kategori: teknoloji,1
+4305,teknoloji,ekonomi,Kategori: ekonomi,0
+4310,teknoloji,ekonomi,Kategori: ekonomi,0
+4312,teknoloji,teknoloji,Teknoloji,1
+4313,teknoloji,teknoloji,Kategori: teknoloji,1
+4329,teknoloji,teknoloji,Teknoloji,1
+4333,teknoloji,teknoloji,Kategori: teknoloji,1
+4342,teknoloji,teknoloji,Kategori: teknoloji,1
+4349,teknoloji,ekonomi,Kategori: ekonomi,0
+4355,teknoloji,teknoloji,Kategori: teknoloji,1
+4356,teknoloji,teknoloji,Teknoloji,1
+4365,teknoloji,teknoloji,Teknoloji,1
+4367,teknoloji,ekonomi,Kategori: ekonomi,0
+4370,teknoloji,ekonomi,Kategori: ekonomi,0
+4372,teknoloji,teknoloji,Teknoloji,1
+4378,teknoloji,teknoloji,Kategori: teknoloji,1
+4385,teknoloji,teknoloji,Teknoloji,1
+4387,teknoloji,ekonomi,Kategori: ekonomi,0
+4390,teknoloji,teknoloji,Kategori: teknoloji,1
+4394,teknoloji,teknoloji,Kategori: teknoloji,1
+4396,teknoloji,teknoloji,Teknoloji,1
+4397,teknoloji,ekonomi,Kategori: ekonomi,0
+4399,teknoloji,teknoloji,Kategori: teknoloji,1
+4403,teknoloji,ekonomi,Kategori: ekonomi,0
+4404,teknoloji,teknoloji,Kategori: teknoloji,1
+4407,teknoloji,ekonomi,Kategori: ekonomi,0
+4411,teknoloji,__parse_error__,Kategori: sosyal_media,0
+4417,teknoloji,teknoloji,Kategori: teknoloji,1
+4418,teknoloji,ekonomi,Kategori: ekonomi,0
+4426,teknoloji,teknoloji,Kategori: teknoloji,1
+4450,teknoloji,teknoloji,Teknoloji,1
+4453,teknoloji,ekonomi,Kategori: ekonomi,0
+4459,teknoloji,dunya,Dunya,0
+4467,teknoloji,teknoloji,Kategori: teknoloji,1
+4477,teknoloji,teknoloji,Teknoloji,1
+4479,teknoloji,ekonomi,Kategori: ekonomi,0
+4487,teknoloji,teknoloji,Kategori: teknoloji,1
+4488,teknoloji,teknoloji,Kategori: teknoloji,1
+4490,teknoloji,ekonomi,Kategori: ekonomi,0
+4491,teknoloji,ekonomi,Kategori: ekonomi,0
+4498,teknoloji,teknoloji,Teknoloji,1
+4512,teknoloji,ekonomi,Kategori: ekonomi,0
+4515,teknoloji,teknoloji,Kategori: teknoloji,1
+4517,teknoloji,saglik,Saglık,0
+4519,teknoloji,teknoloji,Teknoloji,1
+4522,teknoloji,teknoloji,Kategori: teknoloji,1
+4527,teknoloji,teknoloji,Teknoloji,1
+4537,teknoloji,teknoloji,Kategori: teknoloji,1
+4538,teknoloji,teknoloji,Kategori: teknoloji,1
+4549,teknoloji,teknoloji,Kategori: teknoloji,1
+4552,teknoloji,teknoloji,Kategori: teknoloji,1
+4554,teknoloji,teknoloji,Teknoloji,1
+4555,teknoloji,ekonomi,Kategori: ekonomi,0
+4572,teknoloji,teknoloji,Teknoloji,1
+4584,teknoloji,ekonomi,Kategori: ekonomi,0
+4585,teknoloji,teknoloji,Kategori: teknoloji,1
+4586,teknoloji,teknoloji,Kategori: teknoloji,1
+4596,teknoloji,teknoloji,Kategori: teknoloji,1
+4597,teknoloji,teknoloji,Kategori: teknoloji,1
+4600,teknoloji,ekonomi,Kategori: ekonomi,0
+4602,teknoloji,teknoloji,Kategori: teknoloji,1
+4609,teknoloji,teknoloji,Teknoloji,1
+4620,teknoloji,teknoloji,Kategori: teknoloji,1
+4625,teknoloji,dunya,Dunya,0
+4627,teknoloji,ekonomi,Kategori: ekonomi,0
+4629,teknoloji,teknoloji,Kategori: teknoloji,1
+4633,teknoloji,ekonomi,Kategori: ekonomi,0
+4640,teknoloji,teknoloji,Teknoloji,1
+4642,teknoloji,teknoloji,Kategori: teknoloji,1
+4643,teknoloji,ekonomi,Kategori: ekonomi,0
+4645,teknoloji,teknoloji,Kategori: teknoloji,1
+4656,teknoloji,teknoloji,Teknoloji,1
+4659,teknoloji,teknoloji,Kategori: teknoloji,1
+4666,teknoloji,teknoloji,Kategori: teknoloji,1
+4678,teknoloji,teknoloji,Teknoloji,1
+4688,teknoloji,teknoloji,Kategori: teknoloji,1
+4700,teknoloji,teknoloji,Kategori: teknoloji,1
+4703,teknoloji,teknoloji,Kategori: teknoloji,1
+4704,teknoloji,ekonomi,Ekonomi,0
+4706,teknoloji,teknoloji,Teknoloji,1
+4709,teknoloji,teknoloji,Kategori: teknoloji,1
+4720,teknoloji,teknoloji,Teknoloji,1
+4725,teknoloji,kultur,Kategori: kultur,0
+4727,teknoloji,teknoloji,Kategori: teknoloji,1
+4736,teknoloji,teknoloji,Teknoloji,1
+4737,teknoloji,teknoloji,Kategori: teknoloji,1
+4741,teknoloji,ekonomi,Kategori: ekonomi,0
+4743,teknoloji,teknoloji,Teknoloji,1
+4747,teknoloji,teknoloji,Kategori: teknoloji,1
+4757,teknoloji,teknoloji,Kategori: teknoloji,1
+4765,teknoloji,teknoloji,Kategori: teknoloji,1
+4776,teknoloji,teknoloji,Kategori: teknoloji,1
+4777,teknoloji,teknoloji,Kategori: teknoloji,1
+4782,teknoloji,teknoloji,Kategori: teknoloji,1
+4791,teknoloji,ekonomi,Kategori: ekonomi,0
+4792,teknoloji,teknoloji,Kategori: teknoloji,1
+4793,teknoloji,ekonomi,Kategori: ekonomi,0
+4798,teknoloji,teknoloji,Kategori: teknoloji,1
+4806,teknoloji,ekonomi,Ekonomi,0
+4824,teknoloji,ekonomi,Kategori: ekonomi,0
+4831,teknoloji,teknoloji,Teknoloji,1
+4835,teknoloji,saglik,Saglık,0
+4844,teknoloji,teknoloji,Kategori: teknoloji,1
+4846,teknoloji,teknoloji,Kategori: teknoloji,1
+4851,teknoloji,teknoloji,Teknoloji,1
+4859,teknoloji,teknoloji,Kategori: teknoloji,1
+4862,teknoloji,teknoloji,Teknoloji,1
+4870,teknoloji,__parse_error__,Teknikoloji,0
+4874,teknoloji,teknoloji,Kategori: teknoloji,1
+4876,teknoloji,teknoloji,Kategori: teknoloji,1
+4879,teknoloji,teknoloji,Kategori: teknoloji,1
+4895,teknoloji,teknoloji,Kategori: teknoloji,1

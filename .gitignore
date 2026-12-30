@@ -1,0 +1,15 @@
+# Ham ve işlenmiş veri (lisans belirsiz; depoya eklenmez)
+data/raw/*.parquet
+data/raw/*.part
+data/processed/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+
+# Şekil dönüştürme geçici dosyaları
+*_tmp.png

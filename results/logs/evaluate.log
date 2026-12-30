@@ -1,0 +1,36 @@
+C:\Users\Asus\AppData\Local\Temp\slmenv312\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\Asus\AppData\Local\Temp\slmenv312\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\Asus\AppData\Local\Temp\slmenv312\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+C:\Users\Asus\AppData\Local\Temp\slmenv312\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+                model  precision_macro  precision_sd  recall_macro  recall_sd  f1_macro    f1_sd  accuracy  accuracy_sd  ms_per_example    ms_sd  tekrar
+  BERTurk (ince ayar)         0.923266      0.003982      0.922597   0.004903  0.922660 0.004522  0.920925     0.004501       17.879800 0.037808       5
+Qwen2.5-1.5B-Instruct         0.584669           NaN      0.443614        NaN  0.434426      NaN  0.451542          NaN      228.689676      NaN       1
+  Qwen2.5-3B-Instruct         0.686882           NaN      0.558058        NaN  0.543854      NaN  0.566079          NaN      936.344513      NaN       1
+Llama-3.2-3B-Instruct         0.782669           NaN      0.672389        NaN  0.667848      NaN  0.678414          NaN      866.246145      NaN       1
+                model  params_billion  f1_macro  ms_per_example  gpu_peak_gb  ram_peak_gb
+  BERTurk (ince ayar)        0.110623  0.922660       17.879800     2.863519     1.798307
+Qwen2.5-1.5B-Instruct        1.543714  0.434426      228.689676     3.894737     1.868780
+  Qwen2.5-3B-Instruct        3.085939  0.543854      936.344513     4.552147     3.987337
+Llama-3.2-3B-Instruct        3.212750  0.667848      866.246145     5.023662     4.164202
+              model_a               model_b  b_a_dogru_b_yanlis  c_a_yanlis_b_dogru     p_mcnemar  odds_ratio  or_duzeltmeli     f1_a     f1_b  delta_f1    ga_alt    ga_ust        p_holm  anlamli_holm
+  BERTurk (ince ayar) Qwen2.5-1.5B-Instruct                 444                  23 3.059504e-102   19.304348          False 0.916812 0.434426  0.482386  0.449917  0.516794 1.835702e-101          True
+  BERTurk (ince ayar)   Qwen2.5-3B-Instruct                 336                  19  4.138244e-76   17.684211          False 0.916812 0.543854  0.372958  0.340301  0.407071  2.069122e-75          True
+  BERTurk (ince ayar) Llama-3.2-3B-Instruct                 243                  28  6.112019e-44    8.678571          False 0.916812 0.667848  0.248964  0.217864  0.277948  2.444808e-43          True
+Qwen2.5-1.5B-Instruct   Qwen2.5-3B-Instruct                  76                 180  6.680937e-11    0.422222          False 0.434426 0.543854 -0.109428 -0.144774 -0.074357  1.336187e-10          True
+Qwen2.5-1.5B-Instruct Llama-3.2-3B-Instruct                  67                 273  1.230742e-30    0.245421          False 0.434426 0.667848 -0.233422 -0.268579 -0.198198  3.692227e-30          True
+  Qwen2.5-3B-Instruct Llama-3.2-3B-Instruct                  84                 186  4.963880e-10    0.451613          False 0.543854 0.667848 -0.123994 -0.161971 -0.088805  4.963880e-10          True
+                model     label  precision   recall       f1  support
+  BERTurk (ince ayar)   siyaset   0.865772 0.934783 0.898955      138
+  BERTurk (ince ayar)     dunya   0.864286 0.889706 0.876812      136
+  BERTurk (ince ayar)   ekonomi   0.883721 0.826087 0.853933      138
+  BERTurk (ince ayar)    kultur   0.962963 0.920354 0.941176      113
+  BERTurk (ince ayar)    saglik   0.944882 0.952381 0.948617      126
+  BERTurk (ince ayar)      spor   0.969231 0.992126 0.980545      127
+  BERTurk (ince ayar) teknoloji   0.936000 0.900000 0.917647      130
+Qwen2.5-1.5B-Instruct   siyaset   0.696078 0.514493 0.591667      138
+Qwen2.5-1.5B-Instruct     dunya   0.500000 0.066176 0.116883      136
+Qwen2.5-1.5B-Instruct   ekonomi   0.264237 0.840580 0.402080      138

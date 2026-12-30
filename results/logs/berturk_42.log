@@ -1,0 +1,22 @@
+eğitim/doğrulama/test: 3267 363 908
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   2%|▏         | 4/199 [00:00<00:06, 28.15it/s]Loading weights:   4%|▍         | 8/199 [00:00<00:05, 32.91it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 662.96it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-turkish-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+  tohum 42 dönem 1: doğrulama makro F1 = 0.9107
+  tohum 42 dönem 2: doğrulama makro F1 = 0.9214
+  tohum 42 dönem 3: doğrulama makro F1 = 0.9275
+tohum 42: test makro F1=0.9168 doğruluk=0.9152 eğitim=459s ms/örnek=17.842 GPU=2.86GB RAM=1.81GB

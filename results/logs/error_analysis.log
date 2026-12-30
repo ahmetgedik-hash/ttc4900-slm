@@ -1,0 +1,13 @@
+Havuzdaki hata sayısı: 1184 | medyan uzunluk: 1519.5
+En sık çiftler: sağlık→ekonomi (224); dünya→siyaset (130); dünya→ekonomi (100)
+                       tur                                                                                          tanim  ornek_sayisi  oran_yuzde  ornek_id ornek_gercek ornek_tahmin
+      Çözümlenemeyen çıktı                                       Yanıtta tek bir geçerli kategori adı bulunmayan çıktılar            76         6.4        13      siyaset            -
+Sık karışan kategori çifti Havuzda en sık karışan üç çift: sağlık→ekonomi (224); dünya→siyaset (130); dünya→ekonomi (100)           454        38.3       701        dünya      ekonomi
+                Kısa metin                             Test metin uzunluğu medyanının (1.519 karakter) altındaki haberler           316        26.7        47      siyaset    teknoloji
+                     Diğer                                                            Yukarıdaki üç türe girmeyen hatalar           338        28.5        11      siyaset       kültür
+model           Llama-3.2-3B-Instruct  Qwen2.5-1.5B-Instruct  Qwen2.5-3B-Instruct
+tur                                                                              
+cozumlenemeyen                     11                     33                   32
+diger                             105                    136                   97
+kisa_metin                         72                    144                  100
+sik_cift                          104                    185                  165

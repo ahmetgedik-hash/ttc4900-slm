@@ -1,0 +1,6 @@
+{
+ "n_test": 908,
+ "sinyal_esik_alpha": 0.05,
+ "n_boot": 1000,
+ "berturk_tohum": 42
+}
